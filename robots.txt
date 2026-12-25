@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ryoko-pro.onrender.com/sitemap.xml
