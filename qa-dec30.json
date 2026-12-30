@@ -1,0 +1,30 @@
+{
+  "file": "/workspace/render-batch-3/sites/ryoko-pro/index.html",
+  "title": "Ryoko Pro® | USA Website",
+  "wordCount": 1635,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 2,
+  "missingFullStop": [
+    "<p>: ...Only for: $119.94/6 Months",
+    "<p>: ...Regular Price: $399.80/6 Months"
+  ],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 6.98,
+  "maxOverlapSibling": "ryokopro",
+  "identicalSents": 6,
+  "identicalSamples": [
+    "ryokopro: what happens after i click the ryoko pro buy now button",
+    "ryokopro: how safe is my credit card information on your website",
+    "ryokopro: ryoko pro is a trademark of its owner"
+  ]
+}
