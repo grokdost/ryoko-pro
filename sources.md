@@ -13,3 +13,7 @@
   3. iTechGuides — https://www.itechguides.com/my-honest-review-of-ryoko-pro-portable-wifi-router/
   4. Trustpilot (Ryoko) — https://www.trustpilot.com/review/www.getryoko.com
   5. Ryoko Official Site — https://getryoko.com/
+
+## Dec 31 update (2026-12-31)
+- Title kept in USA Website format
+- Template has no customer review section
